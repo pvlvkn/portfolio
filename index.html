@@ -2,7 +2,7 @@
 <html lang="ru"><head>
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XmzbHbiK/yJFxr81kIodEKMU9BE3Pf0hI76bnzlluGY=' 'sha256-oPmd7lCLd6ipE2Pj/B+wXorXKXL9WkkVhNoYGzCkCfA='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XmzbHbiK/yJFxr81kIodEKMU9BE3Pf0hI76bnzlluGY=' 'sha256-dPmXcO9Ctay/Q4t3JECVSbS4lIxXfz9CHf4/XBC1gbc='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Павел Лёвкин — Продуктовый дизайнер</title>
 <link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAADSUlEQVR4nByTS2wbVRSGv7l3Hn7WLYE8XJLSQvOqCCEpBBECpYKwQSAhBQmJHcoOVpVAsEOwYV2JDaXAjscCwQI1PNSmtFDRVqWIBFU0SdM0jSMldhx7xvZ4Ztwzvlej+9CZ///Pf+4xkfHWyXMzRhi+h6HHWy0wVHwbbwySysePEnKKpyH3EVpFV5uR9cnn70x9Z7z96e8zEvptS4Jb8rfSClPXWD1zmiBoEnglkskkOneA/LNv0gpCwRWgVkRkqNf15GuzXylt5g1tYJuajNngz1MfEDXreJWdNmij4ePtFKitL6Btm8z9+0WlgaPVQWWZ+qhtKRKWJl7/OPU+vu+TyaRJp1NsbmwQhgG5TIbK9l3+v/A9pqmwbQttmUdNGZKZEadLZfE3irtlhvoH2swduQzD/Q9TKBTIZrN093RRLlfbRKHkrZF0Y+ZYTuzZL+d/5vEjj3L5r0sUt4t0pqy2kYFEu0Eg9hlMHZ+mvrHEnt5BYk9NMwaQqYwWd25co7qeZnOriCUsa9WQN0b7YqlcWilQqgec/fUnnruvj9GDg+2qmHYMIOwZw2V2cohUxuLCdUWh4lGquHzzzxrde1K4jTp9HVn+W9tlX26vEGgphADIKpmIo26JRrXM2MAIOb2PqyvLOKJisvcBTp7/m65Uiobf4PhjhxhUrpRbAOS9mElx1BAJQS7PxMhhXM8j6wT4lTKeSF8pOhwbeJD1asSNm7eYHh8m9eIMlShOQKESZoSjWiRNAXnpXUoRnF1cZHlrl0OpHDk7JTIdIombeWaI3bonzAmJR75IFNiGlCMeWl5gFrcZMvHEk7z8fBZVdJm7doUf/73NK08NUZScj82coOJookiY4jImdbwx8K//wOkvv6Aj65DvyfPQ/m6aTpreyiOc6D/AVqhwxSc/04ND+xG0+8IU+RfNYHdydfEKYc1jYuww8wvLrBbFbcsibSdY8lwSrQYLtzZ51QwJ2k3VbriLKqGNj9fmPpNDwPzSTrtZRvo6SYU1VjbWWVi5Sc0ts9eG0A/4+sNZkrpFQoUkLf2Rmho/ciZqei+4XuOcFsZ6oynGWXQlHcZ6uxnOd9JpS5NJE12+XcJzK2SD7XnbNqefHh2auwcAAP//GMjpXgAAAAZJREFUAwBpkE650RgCtAAAAABJRU5ErkJggg==">
@@ -127,7 +127,7 @@ h1{font-size:var(--name);font-weight:600;line-height:1.04;letter-spacing:-.058em
 .role{font-size:var(--role);line-height:1.2;letter-spacing:-.032em;margin:7px 0 0;color:#505050}
 .chips{justify-content:center;flex-wrap:wrap;gap:5px;margin:15px 0 0}
 .chips span{font-size:var(--chip);line-height:1.35;font-weight:400;color:#535353;background:#f2f2f2;padding:4px 10px;border-radius:8px;letter-spacing:-.012em}
-.intro{max-width:580px;margin:19px auto 0;font-size:var(--body);line-height:1.5;letter-spacing:-.025em;text-wrap:balance}
+.intro{color:var(--mute);max-width:580px;margin:19px auto 0;font-size:var(--body);line-height:1.5;letter-spacing:-.025em;text-wrap:balance}
 
 .inline{display:inline-flex;align-items:center;color:var(--ink);white-space:nowrap;gap:1px}
 .cta{margin-top:24px;display:inline-flex;gap:6px;padding:0 16px;height:40px;justify-content:center;border-radius:9999px;color:white;font-size:1rem;line-height:20px;letter-spacing:-.375px;font-weight:600;background:#0b0b0b;box-shadow:0 5px 12px #0000001a,inset 0 0 0 1px #00000035,inset 0 0 10px #ffffff91,inset 0 2px 6px #ffffff42;transition:transform .2s ease,box-shadow .2s ease}
@@ -249,7 +249,7 @@ dialog.k-dialog{width:min(768px,94%);background:#fff}
 .k-case h2{color:black;font-size:var(--name);outline:none}
 .k-case p,.k-work dd{font-size:var(--body);line-height:1.5;margin:10px 0 22px;max-width:73ch;color:var(--mute);text-wrap:pretty}
 .k-case .k-tag{font-size:var(--role);max-width:none;margin:8px 0 0;padding-bottom:24px;border-bottom:1px solid #dedede}
-.k-work,.bike-title,.bike-promo{--case-space:26px}
+.k-work{--case-space:26px}
 .k-work{margin:0;padding:var(--case-space) 0;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;border-bottom:1px solid #dedede}
 .k-work>div{max-width:706px;display:grid;gap:6px}
 .k-work dt,.k-case h4{font-size:var(--body);font-weight:600;letter-spacing:-.025em;line-height:1.4;margin:0}
@@ -257,31 +257,24 @@ dialog.k-dialog{width:min(768px,94%);background:#fff}
 .k-disclosure,.k-results dd{color:var(--mute);font-size:var(--small);line-height:1.4;letter-spacing:-.012em}
 .k-landing{margin:0}
 .k-disclosure{margin:12px 0 0;text-wrap:pretty}
-.k-results{display:grid;grid-template-columns:1.12fr .94fr 1.14fr;gap:12px;margin:24px auto 28px 0;width:min(100%,706px);text-align:left}
-.k-results>div{border-radius:14px;background:#f5f5f5;padding:16px 18px}
+.k-results{display:grid;grid-template-columns:1.12fr .94fr 1.14fr;gap:10px;margin:24px auto 28px 0;width:min(100%,706px);text-align:left}
+.k-results>div{border-radius:14px;background:#f5f5f5;padding:16px;min-width:0}
 .k-results dt{font-size:clamp(23px,3.35cqw,28px);line-height:1.16;letter-spacing:-.042em;font-weight:400;color:#000}
-.k-results dd{margin:6px 0 0;text-wrap:pretty}
-@container(max-width:680px){
- .k-results{gap:10px}
- .k-results>div{padding:14px}
-}
+.k-results dd{margin:8px 0 0;text-wrap:pretty;overflow-wrap:anywhere}
 @container(max-width:570px){
- .k-work,.bike-title,.bike-promo{--case-space:24px}
+ .k-work{--case-space:24px}
  .k-work{gap:24px}
  .k-work>div{grid-template-columns:minmax(0,1fr);gap:8px}
  .k-work dt{line-height:1.3}
  .k-work dd{line-height:1.5;text-wrap:pretty}
- .k-results{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin:24px 0;gap:10px}
- .k-results>div{padding:16px;border-radius:12px}
+ .k-results{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin:24px 0}
+ .k-results>div{border-radius:12px}
  .k-results dt{font-size:clamp(20px,6cqw,24px)}
- .k-results>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+ .k-results>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(64px,max-content) minmax(0,1fr);gap:12px;align-items:start}
  .k-results>div:last-child dd{margin:0}
  .k-disclosure{margin-top:10px}
 }
 @container(max-width:330px){
- .k-results{gap:8px}
- .k-results>div{padding:13px 10px}
- .k-results>div:last-child{gap:14px}
  .k-results dd{font-size:13px}
 }
 .k-case section{margin-top:54px}
@@ -340,9 +333,8 @@ dialog.k-lightbox{width:100%;height:100dvh;max-height:none;max-width:none;margin
  .k-controls{gap:4px;padding:1px 4px}
 }
 .mail-case .mail-research{margin-top:32px}
-.mail-case .k-results{grid-template-columns:1fr 1fr 1.22fr;gap:10px;margin:0}
-.mail-case .k-results>div{padding:16px}
-.mail-case .k-results dd{margin-top:9px;overflow-wrap:anywhere}
+.mail-case .k-results{grid-template-columns:1fr 1fr 1.22fr;margin:0}
+.mail-research p{margin-bottom:24px}
 .mail-tabs button{padding-inline:16px}
 .mail-preview{width:100%;display:block;cursor:zoom-in;overflow:hidden;border-radius:14px;background:#fafafa;box-shadow:0 0 0 1px #0000000e}
 .mail-layout{display:flex;width:100%;aspect-ratio:1440/810;overflow:hidden;background:#fafafa}
@@ -360,8 +352,6 @@ dialog.k-lightbox{width:100%;height:100dvh;max-height:none;max-width:none;margin
 .mail-test p:last-child{margin-bottom:0}
 @container(max-width:570px){
  .mail-case .k-results{grid-template-columns:1fr 1fr}
- .mail-case .k-results>div{padding:13px;min-width:0}
- .mail-case .k-results>div:last-child dd{margin:0}
  .mail-tabs{max-width:100%;width:100%;gap:0;justify-content:space-between}
  .mail-tabs button{padding:9px 3px;letter-spacing:-.035em;font-size:clamp(12px,3.8cqw,14px);flex:auto;white-space:nowrap}
  .mail-preview .mail-layout{aspect-ratio:342/493;mask-image:linear-gradient(#000 91%,transparent)}
@@ -444,16 +434,18 @@ dialog.k-lightbox{width:100%;height:100dvh;max-height:none;max-width:none;margin
 .intro .inline{display:inline-block;vertical-align:baseline}
 .bikefi-icon{width:1.16em;height:1.16em;display:inline-block;vertical-align:-.22em;margin-right:.28em;border-radius:24%;box-shadow:0 0 0 1px #00000017,0 1px 2px #0000000c}
 @media (hover:hover) and (pointer:fine){
- :is(nav [data-contact],.intro .inline):hover{color:var(--mute)}
+ nav [data-contact]:hover{color:var(--mute)}
+ .intro .inline:hover{color:var(--blue)}
 }
-:is(nav [data-contact],.intro .inline):focus-visible{color:var(--mute)}
+nav [data-contact]:focus-visible{color:var(--mute)}
+.intro .inline:focus-visible{color:var(--blue)}
 .bike-title h2{display:flex;align-items:center;gap:13px;padding:0;line-height:1.15}
 .bike-title h2 img{border-radius:24%;box-shadow:0 1px 5px #0001,0 0 0 1px #0000000e}
-.bike-title p{margin:8px 0 0;font-size:var(--role);max-width:none}
-.bike-title .bike-store{margin-top:var(--case-space);min-height:44px;height:auto;padding:10px 19px;font-size:var(--label);vertical-align:top}
-.bike-case .bike-promo{display:block;border-radius:16px;background:#000;overflow:hidden;width:100%;height:auto;aspect-ratio:16/9;cursor:zoom-in;margin-top:var(--case-space)}
+.bike-title p{margin:16px 0 0;font-size:var(--role);max-width:none}
+.bike-title .bike-store{margin-top:16px;min-height:44px;height:auto;padding:10px 19px;font-size:var(--label);vertical-align:top}
+.bike-case .bike-promo{display:block;border-radius:16px;background:#000;overflow:hidden;width:100%;height:auto;aspect-ratio:16/9;cursor:zoom-in;margin-top:32px}
 .bike-promo img{display:block;width:100%;height:auto}
-.bike-case .k-work{border:0;padding-bottom:0}
+.bike-case .k-work{--case-space:32px;border:0;padding-bottom:0}
 .bike-case dd+dd{margin-top:8px}
 .k-lightbox .k-stage .bike-zoom{display:block;width:min(100vw,177.7778dvh);height:auto;margin:auto;cursor:zoom-in}
 .k-lightbox .k-stage .bike-zoom.large{width:clamp(1100px,160vw,2304px);cursor:zoom-out}
@@ -529,17 +521,19 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
 }
 @media(max-width:700px){
  :root{--nav-y:14px}
- .contact-symbol{display:block;width:20px;height:20px}
- nav [data-contact]{width:43px;height:42px;padding:0}
+ .site-head nav{--hit:clamp(44px,12vw,48px);padding:6px;font-size:var(--small)}
+ nav .contact-symbol{display:block;width:22px;height:22px}
+ nav [data-contact]{width:calc(var(--hit) + 2px);height:var(--hit);padding:0}
  nav [data-contact] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
- nav .theme-switch{width:40px;height:40px;margin-left:7px}
- nav .lang{height:40px;margin-left:5px;padding:0 12px;gap:5px}
+ nav .theme-switch{width:var(--hit);height:var(--hit);margin-left:6px}
+ nav .lang{height:var(--hit);margin-left:6px;padding:0 12px;gap:5px;font-size:var(--small)}
+ nav .theme-switch svg,nav .lang svg{width:20px;height:20px}
  .availability{top:calc(20px + env(safe-area-inset-top,0px));gap:10px;justify-content:space-between;max-width:470px}
  .site-head nav{top:auto;bottom:calc(13px + env(safe-area-inset-bottom,0px))}
  body:has(dialog[open]) .site-head nav{visibility:hidden}
- html{scroll-padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+ html{scroll-padding-bottom:calc(98px + env(safe-area-inset-bottom,0px))}
  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
- #copy-toast{top:auto;bottom:calc(85px + env(safe-area-inset-bottom,0px))}
+ #copy-toast{top:auto;bottom:calc(96px + env(safe-area-inset-bottom,0px))}
  .local-time>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  .job-status{--size:7px;padding-left:19px}
 
@@ -578,13 +572,12 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
 .k-lightbox:has(.mail-layout){padding:calc(64px + env(safe-area-inset-top)) 0 16px}
 .k-lightbox:has(.mail-layout) .k-exit{top:calc(12px + env(safe-area-inset-top))}
 @media(min-width:701px) and (max-width:740px){
- .k-dialog:has(.mail-case,.bike-case) .detail{padding-inline:36px}
+ .k-dialog .detail{padding-inline:36px}
 }
 @container(max-width:390px){
- .mail-case .k-results{grid-template-columns:1fr;gap:8px}
- .mail-case .k-results>div,.mail-case .k-results>div:last-child{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px;padding:13px 14px}
- .mail-case .k-results dd{margin:0;overflow-wrap:normal}
- .mail-case .k-results dt{font-size:21px}
+ .mail-case .k-results{grid-template-columns:1fr}
+ .mail-case .k-results>div{display:grid;grid-template-columns:minmax(64px,max-content) minmax(0,1fr);align-items:start;gap:12px}
+ .mail-case .k-results dd{margin:0}
 }
 .case-close-bar{display:contents}
 @media(max-width:700px){
@@ -672,7 +665,13 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
  --paper-ease:cubic-bezier(.36,.02,.2,1);--reveal:.66s var(--paper-ease);--curl:.14s ease;
 }
 @media(max-width:900px){.hobby-line{column-gap:1em}.tram-link{--rest:.31}}
-.tram-link:active{transform:translate(-50%,-86%)}
+.tram-toggle{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:zoom-in}
+.tram-toggle:active{transform:none}
+.unrolled .tram-toggle{cursor:zoom-out}
+.tram-toggle:focus-visible{outline:none}
+.tram-toggle:focus-visible .tram-lift{outline:3px solid #337eff;outline-offset:5px}
+.tram-link:not(.unrolled) .tram-toggle:focus-visible .tram-lift{outline:none}
+.tram-link:not(.unrolled) .tram-toggle:focus-visible .tram-grip{outline:3px solid #337eff;outline-offset:4px}
 .tram-grip{position:absolute;left:calc(30% - var(--shift));bottom:2%;width:40%;height:24%;pointer-events:auto}
 .tram-lift,.tram-paper,.tram-sheet{position:absolute;inset:0;display:block}
 .tram-lift{transform:translate(calc(-1 * var(--shift)),36%) rotate(-13deg) scale(var(--rest));transition:transform .68s var(--paper-ease);filter:drop-shadow(0 3px 4px #0003) drop-shadow(0 11px 15px #10192940)}
@@ -700,7 +699,7 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
 #tram-hint svg{width:20px;height:20px;flex:none;stroke-width:1.9}
 @media(prefers-reduced-motion:no-preference){
  #tram-hint svg{transition:transform .2s var(--ease)}
- .tram-link:focus-visible #tram-hint svg{transform:translate(2px,-2px)}
+ #tram-hint:focus-visible svg{transform:translate(2px,-2px)}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
  #tram-hint:hover svg{transform:translate(2px,-2px)}
@@ -709,7 +708,7 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
 #tram-hint:before{content:"";position:absolute;inset:-16px 0 100%}
 .tram-link.unrolled #tram-hint{opacity:1;visibility:visible;transform:translate(-50%,0);pointer-events:auto;transition-delay:.27s}
 @media(max-width:700px){
- .tram-link,.tram-link:active{--shift:-37cqw;--size:min(51vw,235px,49svh);--grip-offset:3.9em;--rest:.34;left:50%;top:calc(100% + 10px);transform:translateX(-50%)}
+ .tram-link{--shift:-37cqw;--size:min(51vw,235px,49svh);--grip-offset:3.9em;--rest:.34;left:50%;top:calc(100% + 10px);transform:translateX(-50%)}
  .tram-link:not(.unrolled) .tram-lift{transform:translate(37cqw,calc(-50% - var(--grip-offset))) rotate(-13deg) scale(var(--rest))}
  .tram-grip{bottom:calc(100% + var(--grip-offset) - 12%);min-height:44px}
  .tram-lines{bottom:calc(100% + var(--grip-offset) + 9%)}
@@ -761,8 +760,16 @@ nav .winter-switch[aria-pressed=true]{color:#145caa;background:#dcedff}
  .site-head nav [data-contact]{padding:0 10px}
  .availability{font-size:13px;width:calc(100% - 44px)}
 }
-@media(max-width:700px){nav .winter-switch{width:40px;height:40px;margin-left:5px}nav .theme-switch{margin-left:5px}}
-@media(max-width:360px){nav [data-contact]{width:39px}nav .lang{padding-inline:9px}}
+@media(max-width:700px){
+ nav .winter-switch{width:var(--hit);height:var(--hit);margin-left:6px}
+ nav .winter-switch svg{width:21px;height:21px}
+}
+@media(max-width:359px){
+ .site-head nav{padding:4px}
+ nav [data-contact]{width:var(--hit)}
+ nav .lang,nav .winter-switch,nav .theme-switch{margin-left:3px}
+ nav .lang{padding-inline:8px;gap:3px}
+}
 .weather,.lights{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .weather{z-index:-1;overflow:hidden;--wire:#465360;opacity:0;transition:opacity .55s}
 [data-theme=dark] .weather{--wire:#898e9b}
@@ -1154,7 +1161,8 @@ body:has(dialog[open]) .snowfall{visibility:hidden}
    </div>
    <div class="hobby-line">
     <p data-en="In my free time, I ride my bike and take photos on film and on my phone. I’ll happily stop in the middle of a field for a good shot.">В свободное время кручу педали, снимаю на плёнку и на телефон. Могу остановиться посреди поля ради красивого кадра.</p>
-    <a class="tram-link" href="https://www.behance.net/gallery/158527107/Scheme-of-tram-routes-v20" target="_blank" rel="noopener noreferrer" aria-label="Трамвайная схема Томска на Behance, откроется в новой вкладке" aria-describedby="tram-hint">
+    <div class="tram-link">
+     <button type="button" class="tram-toggle" aria-expanded="false" aria-controls="tram-hint" aria-label="Развернуть трамвайную схему Томска">
      <span class="tram-grip" aria-hidden="true"></span>
      <span class="tram-lift" aria-hidden="true">
       <span class="tram-paper">
@@ -1167,11 +1175,12 @@ body:has(dialog[open]) .snowfall{visibility:hidden}
       </span>
      </span>
      <svg class="tram-lines" aria-hidden="true" viewBox="0 0 42 21" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17 2 10M20 13 19 2M33 15l6-9"/></svg>
-     <span id="tram-hint">
+     </button>
+     <a id="tram-hint" href="https://www.behance.net/gallery/158527107/Scheme-of-tram-routes-v20" target="_blank" rel="noopener noreferrer">
       <span data-en="I once drew a concept map of Tomsk’s tram routes">А ещё я когда-то нарисовал концепт трамвайной схемы Томска</span>
       <svg aria-hidden="true"><use href="#out"/></svg>
-     </span>
-    </a>
+     </a>
+    </div>
    </div>
   </div>
   <div class="trip-prints">
@@ -1332,9 +1341,9 @@ body:has(dialog[open]) .snowfall{visibility:hidden}
 </dl>
 </header>
 <dl class="k-results" aria-label="Результаты проекта">
- <div><dt data-alt="3 layouts">3 адаптива</dt><dd data-alt="Desktop, tablet and mobile">Десктоп, планшет и телефон</dd></div>
- <div><dt data-alt="≈ 2 weeks">≈ 2 недели</dt><dd data-alt="Design time">Срок проектирования</dd></div>
- <div><dt>≈ 40%</dt><dd data-alt="Estimated time saved using AI to assemble the layouts">Экономия времени на сборке макетов с ИИ</dd></div>
+ <div><dt data-alt="3 layouts">3 адаптива</dt><dd data-alt="desktop, tablet and mobile">десктоп, планшет и телефон</dd></div>
+ <div><dt data-alt="≈ 2 weeks">≈ 2 недели</dt><dd data-alt="design time">срок проектирования</dd></div>
+ <div><dt>≈ 40%</dt><dd data-alt="estimated time saved using AI to assemble the layouts">экономия времени на сборке макетов с ИИ</dd></div>
 </dl>
 <figure class="k-landing">
 <button class="k-view k-land"><img width="1440" height="904" alt="Первый экран лендинга Kernova" data-alt-img="Kernova landing page" data-cover></button>
@@ -1528,12 +1537,17 @@ langButton.addEventListener('click',()=>{
  const touch=matchMedia('(hover: none), (pointer: coarse)');
  let coarse=touch.matches;
  const isOpen=()=>poster.classList.contains('unrolled');
- const label=()=>poster.setAttribute('aria-label',coarse&&!isOpen()
-   ?t('Развернуть трамвайную схему Томска','Unroll the Tomsk tram map')
-   :t('Трамвайная схема Томска на Behance, откроется в новой вкладке','Tomsk tram map on Behance, opens in a new tab'));
+ const toggleMap=poster.querySelector('.tram-toggle'),hint=poster.querySelector('#tram-hint');
+ const label=()=>{
+   toggleMap.setAttribute('aria-label',isOpen()
+     ?t('Свернуть трамвайную схему Томска','Roll up the Tomsk tram map')
+     :t('Развернуть трамвайную схему Томска','Unroll the Tomsk tram map'));
+   hint.setAttribute('aria-label',t('Трамвайная схема Томска на Behance, откроется в новой вкладке','Tomsk tram map on Behance, opens in a new tab'));
+ };
  function setOpen(open){
   poster.classList.toggle('unrolled',open);
-  poster.setAttribute('aria-expanded',String(open));
+  toggleMap.setAttribute('aria-expanded',String(open));
+  hint.inert=!open;
   label();
  }
  const line=poster.closest('.hobby-line');
@@ -1547,10 +1561,11 @@ langButton.addEventListener('click',()=>{
    if(!coarse)setOpen(true);
  });
  poster.addEventListener('pointerleave',e=>{
-  if(e.pointerType==='mouse'&&!poster.matches(':focus-visible'))setOpen(false)
+  if(e.pointerType==='mouse'&&!poster.querySelector(':focus-visible'))setOpen(false)
  });
- poster.addEventListener('focus',()=>{if(poster.matches(':focus-visible')&&!coarse)setOpen(true)});
- poster.addEventListener('blur',()=>setOpen(false));
+ poster.addEventListener('focusout',e=>{
+   if(e.relatedTarget&&!poster.contains(e.relatedTarget))setOpen(false)
+ });
  let gesture;
  poster.addEventListener('pointerdown',e=>{
    coarse=e.pointerType!=='mouse';
@@ -1563,17 +1578,22 @@ langButton.addEventListener('click',()=>{
  poster.addEventListener('click',e=>{
    if(e.detail&&gesture?.moved){e.preventDefault();return}
    gesture=null;
-   if(coarse&&!isOpen()){
-     e.preventDefault();setOpen(true);
+   if(hint.contains(e.target))return;
+   if(isOpen()){setOpen(false);return}
+   setOpen(true);
+   if(coarse||innerWidth<=700){
      const sheet=poster.getBoundingClientRect();
      const top=innerWidth<=700?14:90;
      const bottom=innerWidth<=700?document.querySelector('.site-head nav').getBoundingClientRect().top-14:innerHeight-14;
-     const dy=Math.min(sheet.top-top,Math.max(0,poster.querySelector("#tram-hint").getBoundingClientRect().bottom+6-bottom));
+     const dy=Math.min(sheet.top-top,Math.max(0,hint.getBoundingClientRect().bottom+6-bottom));
      if(dy)window.scrollBy({top:dy,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
    }
  });
  document.addEventListener('pointerdown',e=>{if(!poster.contains(e.target))setOpen(false)});
- document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()){
+   if(hint.contains(document.activeElement))toggleMap.focus({preventScroll:true});
+   setOpen(false)
+ }});
  const watch=new IntersectionObserver(([entry])=>{
    poster.classList.toggle('in-frame',entry.isIntersecting);
    if(!entry.isIntersecting&&!coarse)setOpen(false);
@@ -1677,12 +1697,14 @@ langButton.addEventListener('click',()=>{
    hang(performance.now());
    if(!motion.matches)raf=requestAnimationFrame(frame);
  }
- button.addEventListener('click',()=>{
-   enabled=!enabled;
+ function setWinter(active){
+   enabled=active;
    if(enabled){started=performance.now();settled=scene.getBoundingClientRect().bottom<=0||motion.matches}
    document.documentElement.classList.toggle('festive',enabled);
    button.setAttribute('aria-pressed',String(enabled));sync()
- });
+ }
+ button.addEventListener('click',()=>setWinter(!enabled));
+ setWinter(true);
  langButton.addEventListener('click',()=>button.setAttribute('aria-label',t('Зимнее оформление','Winter decorations')));
  const resize=new ResizeObserver(()=>{if(enabled)sync()});
  resize.observe(canvas);resize.observe(scene);
