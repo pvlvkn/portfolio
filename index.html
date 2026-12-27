@@ -598,6 +598,10 @@ nav .theme-switch svg,nav .lang svg{width:18px;height:18px}
  #copy-toast{background:#181818d9;-webkit-backdrop-filter:blur(19px) saturate(105%);backdrop-filter:blur(19px) saturate(105%)}
  [data-theme=dark] #copy-toast{background:#f5f5f6df}
 }
+@media(max-width:700px){
+ #copy-toast{display:inline-flex;padding-inline:12px;gap:8px}
+ #copy-toast .copy-check,#copy-toast .copy-check svg{width:20px;height:20px}
+}
 #copy-toast.copy-manual{flex-direction:column;gap:3px}
 #copy-toast.copy-manual span{font-weight:400;-webkit-user-select:all;user-select:all;cursor:text}
 #copy-toast.copy-manual.is-visible{pointer-events:auto}
